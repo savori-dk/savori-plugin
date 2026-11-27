@@ -1,0 +1,14 @@
+{
+  "name": "savori",
+  "owner": { "name": "Savori", "url": "https://savori.dk" },
+  "metadata": { "description": "Savoris plugins til Claude" },
+  "plugins": [
+    {
+      "name": "savori-kurv",
+      "source": "./plugins/savori-kurv",
+      "description": "Fra opskrift til indkøbskurv hos Bilka, REMA 1000 og Nemlig.com — med priser, standardvalg og din madplan.",
+      "category": "productivity",
+      "keywords": ["indkøb", "indkøbsliste", "kurv", "opskrift", "madplan", "dagligvarer", "Bilka", "REMA 1000", "Nemlig", "Danmark", "groceries", "shopping list"]
+    }
+  ]
+}

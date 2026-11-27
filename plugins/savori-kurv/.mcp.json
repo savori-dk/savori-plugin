@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "savori-kurv": { "type": "http", "url": "https://kurv.savori.dk/mcp" }
+  }
+}
