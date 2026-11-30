@@ -1,6 +1,6 @@
 {
   "name": "savori-kurv",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Fra opskrift til indkøbskurv hos Bilka, REMA 1000 og Nemlig.com. Find en opskrift eller skriv en liste, se varerne med pris og standardvalg, vælg selv, og læg dem i din egen kurv.",
   "author": { "name": "Savori", "url": "https://savori.dk" },
   "homepage": "https://savori.dk/kurv",

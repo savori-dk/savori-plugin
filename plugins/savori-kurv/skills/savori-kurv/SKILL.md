@@ -14,6 +14,7 @@ Bilka, REMA 1000 eller Nemlig.com — med pris, enhedspris og et begrundet stand
 - Følg serverens egne instruktioner om, hvordan svaret skal stilles op.
 - Du lægger aldrig selv varer i kurven: brugeren trykker "Læg i kurven" i indkøbskortet.
   Viser klienten ikke kortet, så giv linket fra `kurv_link`.
+- Linket lægger varerne i kurven med Savori-appen på Android eller bogmærket på en computer. Fra iPhone kan det ikke endnu.
 - Der gennemføres aldrig et køb — brugeren betaler selv i butikken.
 
 Første gang skal brugeren logge ind med en gratis Savori-konto (savori.dk).
