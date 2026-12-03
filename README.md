@@ -20,3 +20,7 @@ Du vælger varerne i indkøbskortet i Claude og trykker på knappen. Derefter:
 - **iPhone:** ikke endnu.
 
 Savori ser aldrig dit butikslogin, og der gennemføres aldrig et køb. Du betaler selv i butikken.
+
+## Bemærk
+
+Uofficiel. Bruger butikkernes egne, ikke-offentlige web-API'er og kan derfor holde op med at virke når som helst. Ikke tilknyttet Nemlig.com, Salling Group eller REMA 1000.
